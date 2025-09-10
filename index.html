@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抖音视频去水印下载器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 密码验证界面 -->
+        <div id="passwordModal" class="modal">
+            <div class="modal-content">
+                <h2>请输入访问密码</h2>
+                <input type="password" id="passwordInput" placeholder="请输入密码" />
+                <button id="passwordSubmit" class="btn btn-primary">确认</button>
+                <div id="passwordError" class="error-message"></div>
+            </div>
+        </div>
+
+        <!-- 主界面 -->
+        <div id="mainContent" class="main-content" style="display: none;">
+            <header class="header">
+                <h1>🎬 抖音视频去水印下载器</h1>
+                <p>支持抖音视频无水印下载，简单快捷</p>
+            </header>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="urlInput">粘贴抖音分享链接：</label>
+                    <textarea id="urlInput" placeholder="请粘贴抖音分享链接，例如：4.89 03/24 cNJ:/ K@W.md 随意"搭讪"韩国美女，印度富人区的三哥能有多自信？ # 外国人 # 歪果仁真会玩 # 印度 # 旅行 # 看世界  https://v.douyin.com/ZOqdo9qsYuY/ 复制此链接，打开Dou音搜索，直接观看视频！"></textarea>
+                </div>
+                <button id="parseBtn" class="btn btn-primary btn-large">
+                    <span id="parseBtnText">开始解析</span>
+                    <div id="loadingSpinner" class="spinner" style="display: none;"></div>
+                </button>
+            </div>
+
+            <!-- 解析结果显示区域 -->
+            <div id="resultSection" class="result-section" style="display: none;">
+                <div class="result-card">
+                    <h3>📹 视频信息</h3>
+                    <div class="video-info">
+                        <div class="info-item">
+                            <label>标题：</label>
+                            <span id="videoTitle">-</span>
+                        </div>
+                        <div class="info-item">
+                            <label>封面预览：</label>
+                            <div class="cover-preview">
+                                <img id="coverImage" src="" alt="视频封面" />
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="download-buttons">
+                        <button id="downloadVideo" class="btn btn-success">
+                            📥 下载视频
+                        </button>
+                        <button id="downloadCover" class="btn btn-info">
+                            🖼️ 下载封面
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 错误信息显示 -->
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+帮我生成一个去水印下载的网站，需求如下：
+1. 暂时不需登录注册，只加一个固定的密码验证，密码 123456
+2. 我们需要一个交互界面，可以粘贴分享链接，用户粘贴的链接如下 4.89 03/24 cNJ:/ K@W.md 随意“搭讪”韩国美女，印度富人区的三哥能有多自信？ # 外国人 # 歪果仁真会玩 # 印度 # 旅行 # 看世界  https://v.douyin.com/ZOqdo9qsYuY/ 复制此链接，打开Dou音搜索，直接观看视频！，需要通过正则提取出http 或者https链接
+有一个开始解析按钮，用户点击开始解析就可以根据api返回的数据 展示解析的 标题、视频地址、封面地址，并预览封面
+可以下载视频和封面
+这是api地址：https://api.guijianpan.com/waterRemoveDetail/xxmQsyByAk?ak=你的秘钥&link=https://v.douyin.com/ZOqdo9qsYuY
+这是api返回的数据结构：
+content中的cover是封面字段，url是视频或者图片链接，你需要通过前端的方式下载
+{
+    "accessToken": "",
+    "code": "10000",
+    "msg": "成功!",
+    "content": {
+        "author": "",
+        "avatar": "",
+        "cover": "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8UTSAHbv4KjhggioEv4TFAeefM1ZwQH2sYeD7~tplv-dy-resize-walign-adapt-aq:720:q75.webp?lk3s=138a59ce&x-expires=1756515600&x-signature=%2FhPB1b95JwIWcplIBp%2BUI4E1yAw%3D&from=327834062&s=PackSourceEnum_AWEME_DETAIL&se=false&sc=cover&biz_tag=aweme_video&l=20250816093602CF8E8B9092420311F682",
+        "coverList": [],
+        "headUrl": "",
+        "imageList": [],
+        "likeNum": 0,
+        "msg": "",
+        "originText": "https://v.douyin.com/ZOqdo9qsYuY",
+        "shortUrl": "https://v.douyin.com/ZOqdo9qsYuY",
+        "shuiYinPlatform": null,
+        "success": true,
+        "title": "随意“搭讪”韩国美女，印度富人区的三哥能有多自信？ #外国人 #歪果仁真会玩 #印度 #旅行 #看世界",
+        "type": "VIDEO",
+        "url": "https://v9-default.365yg.com/2e3a0ce3b41372f7fe68bd18b4143c7e/689fef86/video/tos/cn/tos-cn-ve-15c000-ce/oIR085Eh9CfIXAL7fJRE1wVRdCBIgreuksvGIs/?a=2011&ch=0&cr=0&dr=0&cd=0%7C0%7C0%7C0&cv=1&br=3144&bt=3144&cs=0&ds=3&ft=aT_7TQQqUYqfJEZPo0OW_QYaUqiXXtqmRVJEjUJEpvPD-Ipz&mime_type=video_mp4&qs=0&rc=ZWRpaTU1ODM8M2ZlZDg6OEBpM3lqaHk5cjplNTMzbGkzNEAxMDJjMi4yXy4xMjIwLS0yYSNqZWhsMmRrby9hLS1kLWJzcw%3D%3D&btag=c0000e00030000&dy_q=1755308162&feature_id=fea919893f650a8c49286568590446ef&l=20250816093602F50CD29B5E9166D76423",
+        "videoList": []
+    },
+    "timestamp": 1755308162803
+}
